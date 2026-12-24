@@ -1,0 +1,2 @@
+Astral Ascension Android source project
+Open this folder in Android Studio, install SDK 35 when prompted, sync Gradle, then Build > Build APK(s). Install the resulting debug APK on your Android device. Java 17 and internet access for Gradle dependencies are required on the build computer. No network permission is required by the game. Local saves are stored in WebView local storage. This project has not been compiled or tested on Android. The standalone HTML can also be opened in a compatible browser; local file saving depends on the browser.
